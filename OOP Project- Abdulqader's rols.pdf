@@ -1,0 +1,65 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+7 0 obj
+<< /Length 2670 >>
+stream
+0.06 0.16 0.25 rg 0 744 612 48 re f
+BT /F2 10 Tf 0.75 0.88 0.98 rg 1 0 0 1 48 763 Tm (OOP SIGNAL GENERATOR & VISUALIZER) Tj ET
+BT /F2 22 Tf 0.06 0.16 0.25 rg 1 0 0 1 48 715 Tm (Abdulkader - Project Contribution) Tj ET
+BT /F2 15 Tf 0.07 0.32 0.49 rg 1 0 0 1 48 665 Tm (My contribution) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 641 Tm (I developed the base signal class, implemented sine and square wave) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 623 Tm (generation, and created a visualization of both signals using Python, NumPy) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 605 Tm (and Matplotlib.) Tj ET
+BT /F2 15 Tf 0.07 0.32 0.49 rg 1 0 0 1 48 564 Tm (Signal generation) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 540 Tm (- The abstract Signal class stores amplitude, frequency and phase. It) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 522 Tm (checks that amplitude is nonnegative, frequency is positive, and all three) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 504 Tm (values are finite.) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 481 Tm (- Sine calculates a smooth wave using the sine of the angle. Amplitude) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 463 Tm (controls its height, frequency controls the number of cycles per second,) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 445 Tm (and phase shifts the wave.) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 422 Tm (- Square uses np.where\(\) to select positive or negative amplitude based on) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 404 Tm (the sign of the sine value. This produces a wave with two levels.) Tj ET
+BT /F2 15 Tf 0.07 0.32 0.49 rg 1 0 0 1 48 363 Tm (Visualization) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 339 Tm (I created a time array from the sampling rate and duration. Each time point) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 321 Tm (is used to calculate a signal value. I plotted the sine wave as a line and) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 303 Tm (the square wave as steps, then saved the figure.) Tj ET
+BT /F2 15 Tf 0.07 0.32 0.49 rg 1 0 0 1 48 262 Tm (OOP concepts) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 238 Tm (Both signal classes inherit the shared properties from Signal. Each) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 220 Tm (implements its own generate\(\) method, demonstrating polymorphism. The) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 202 Tm (abstract method requires concrete subclasses to provide their own) Tj ET
+BT /F1 12 Tf 0.16 0.22 0.29 rg 1 0 0 1 48 184 Tm (generation logic.) Tj ET
+BT /F1 9 Tf 0.35 0.43 0.50 rg 1 0 0 1 48 26 Tm (Project contribution) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000261 00000 n 
+0000000331 00000 n 
+0000000406 00000 n 
+0000000474 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3196
+%%EOF
